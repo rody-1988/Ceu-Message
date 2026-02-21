@@ -1,0 +1,138 @@
+@keyframes fuwafuwa {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-4px);
+  }
+  75% {
+    transform: translateX(4px);
+  }
+}
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+.l-hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  background: linear-gradient(to bottom, #3b82f6, #bae6fd);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.l-hero__content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+}
+
+.l-section {
+  padding: 80px 20px;
+}
+
+.l-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.c-cloud {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 9999px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  animation: fuwafuwa 6s ease-in-out infinite;
+  transition: all 0.8s ease;
+}
+.c-cloud.clickable-cloud {
+  cursor: pointer;
+  z-index: 20;
+}
+.c-cloud.clickable-cloud:hover {
+  transform: scale(1.1);
+}
+.c-cloud.cloud-1 {
+  top: 10%;
+  left: 5%;
+  width: 150px;
+  height: 60px;
+  filter: blur(4px);
+}
+.c-cloud.cloud-2 {
+  bottom: 15%;
+  left: 8%;
+  width: 200px;
+  height: 80px;
+  filter: blur(2px);
+}
+.c-cloud.cloud-bg-1 {
+  top: 10%;
+  left: 40%;
+  width: 100px;
+  height: 50px;
+  filter: blur(20px);
+  opacity: 0.7;
+}
+
+.c-main-title {
+  font-size: 2.5rem;
+  color: white;
+  font-style: italic;
+  text-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.p-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+.p-modal.hidden {
+  display: none;
+}
+.p-modal__content {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 30px;
+  width: 90%;
+  max-width: 400px;
+  position: relative;
+  text-align: center;
+  border: 4px solid #f0f9ff;
+}
+
+.u-text-center {
+  text-align: center;
+}
+
+.u-bg-light {
+  background-color: #f8fafc;
+}
+
+.fade-line {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 1s ease-out;
+}
+.fade-line.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}/*# sourceMappingURL=style.css.map */

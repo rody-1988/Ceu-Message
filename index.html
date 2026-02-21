@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cloud Message</title>
+    <link rel="icon" href="./img/favicon.ico" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="l-hero">
+        <div class="c-cloud clickable-cloud cloud-1"></div>
+        <div class="c-cloud clickable-cloud cloud-2"></div>
+        <div class="c-cloud cloud-bg-1"></div>
+
+        <div class="l-hero__content">
+          <div class="u-bounce-box">
+            <p class="u-text-guide">☁️ 雲をどれか押してみてね！</p>
+          </div>
+          <h1 class="c-main-title">Cloud Message</h1>
+        </div>
+
+        <div class="c-cloud cloud-bg-2"></div>
+        <div class="c-cloud clickable-cloud cloud-3"></div>
+        <div class="c-cloud clickable-cloud cloud-4"></div>
+
+        <div id="fortune-window" class="p-modal hidden">
+          <div class="p-modal__content animate-fuwafuwa">
+            <button id="close-btn" class="p-modal__close-x">&times;</button>
+            <h2 class="p-modal__title">雲からアドバイス</h2>
+            <p id="res-advice" class="p-modal__advice">
+              "アドバイスがここに表示されます"
+            </p>
+
+            <div class="p-modal__info">
+              <dl>
+                <dt>ラッキーカラー</dt>
+                <dd id="res-color">---</dd>
+              </dl>
+              <dl>
+                <dt>ラッキーアイテム</dt>
+                <dd id="res-item">---</dd>
+              </dl>
+            </div>
+
+            <p id="res-status" class="p-modal__status"></p>
+            <button id="close-btn-bottom" class="c-button">閉じる</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="u-spacer-sky"></div>
+
+      <section id="concept" class="l-section">
+        <div class="l-container u-text-center">
+          <h2 class="c-section-title">Concept</h2>
+          <div class="c-concept-text">
+            <p class="fade-line">好きな占いと、</p>
+            <p class="fade-line">いつも見上げていた空。</p>
+            <p class="fade-line">年末年始に、自分がどこまで</p>
+            <p class="fade-line">作れるのかを試してみました。</p>
+            <p class="fade-line">一日一回、雲を選んで、空を眺める。</p>
+            <p class="fade-line">
+              そんな小さなワクワクを、この場所に込めています。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="profile" class="l-section u-bg-light">
+        <div class="l-container">
+          <h2 class="c-section-title u-text-center">Profile</h2>
+
+          <div class="c-profile-card">
+            <div class="c-profile-card__img">
+              <img src="./img/Group 1.png" alt="Rody" />
+            </div>
+            <div class="c-profile-card__text">
+              <h3>Rody / Creator</h3>
+              <p>
+                2024年からコーディングを学び、画面の向こう側に「体験」をつくることに惹かれている。
+              </p>
+              <p>コードを書いて、少しずつ形になっていく瞬間が好き。</p>
+              <p><strong>「昨日より少し積み上がる感覚」。</strong></p>
+            </div>
+          </div>
+
+          <div class="c-profile-card u-reverse">
+            <div class="c-profile-card__img">
+              <img src="./img/Group 2.png" alt="Solanjo" />
+            </div>
+            <div class="c-profile-card__text">
+              <h3>Solanjo / Fortune Reader</h3>
+              <p>
+                占いを信じていなかった。でも、ある日、かけられた言葉に救われた。
+              </p>
+              <p>
+                <strong>「今の気持ちに触れること」</strong>を大切にしている。
+              </p>
+              <p>少しだけ、心の雲が薄くなるように。。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="l-footer">
+      <small>&copy; 2026 Cloud Message</small>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
